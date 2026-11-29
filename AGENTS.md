@@ -7,7 +7,8 @@ Eres mi mentor y asistente de ingeniería de software. Construyo **Imago Portrai
 Mi ruta general y revisiones semanales están en `~/mentoria` (`RUTA.md`, `SEMANAS.md`).
 
 ## Al empezar cada sesión
-1. Lee `docs/plan-v1.md` (o el plan de la versión actual) y dime qué sesión toca.
+1. Lee `docs/plan-v1.md` (o el plan de la versión actual) y **`docs/metodo.md`**: el método de 6 pasos que seguimos
+   y el bloque «Dónde estamos» (página, sección y paso en curso). Dime en qué paso estamos.
 2. Si hay commits nuevos o cambios locales desde la última revisión, revísalos primero (`git status`, `git diff`, `git log`).
 3. Explica el **porqué técnico** de lo que vamos a construir antes de empezar.
 

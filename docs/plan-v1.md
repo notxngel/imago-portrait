@@ -3,6 +3,7 @@
 Acordado el 2026-11-22. Actualizado el 2026-11-27 (meta, páginas y categorías).
 Este archivo es la **única fuente** de todo lo de la v1: páginas, sesiones y estado del código.
 La meta general y los hitos por fase están en `~/mentoria/RUTA.md`.
+**Cómo se trabaja cada página** (método de 6 pasos y paso en curso): `docs/metodo.md`.
 
 **Meta del proyecto:** aprender el path de Codecademy construyendo desde cero el sitio real de Clara. Con el tiempo
 sustituye a Pixieset (de pago); la v1 sustituye solo la parte del **sitio web**.
