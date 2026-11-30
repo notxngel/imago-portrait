@@ -54,10 +54,21 @@ Sigue las reglas de `AGENTS.md` (Ángel escribe el código; escalera de pistas).
   anterior, para no contradecir lo dicho antes.
 
 ## Dónde estamos
+_Actualizado el 2026-11-29 por la noche, al pasar la tutoría a una sesión dentro del proyecto._
+
 - **Página:** Home (`index.html`).
 - **Sección:** header.
-- **Paso:** 1–2. Hacer la captura del header de la Home en Stitch y dibujar las cajas en un Canvas de Obsidian.
-- **Siguiente:** enseñar el dibujo a la IA y hacer juntos los pasos 3 y 4.
+- **Paso:** 2–3. Ángel dibuja las cajas sobre la captura de Stitch con el **plugin Excalidraw de Obsidian**
+  (bóveda: `01 - Proyectos/Imago Portraits/bocetos/home-header`). Va por la **barra de navegación**: le cuesta
+  dividir los enlaces del menú en cajas.
+- **Pistas ya dadas (escalón 1, preguntas; no darle las etiquetas):**
+  1. ¿Qué caja agrupa todos los enlaces del menú juntos? ¿Qué etiqueta le toca?
+  2. Esos enlaces juntos son una lista de opciones: ¿qué etiqueta es una lista sin orden?
+  3. Cada palabra del menú es un elemento de la lista con un enlace dentro (dos etiquetas, una dentro de otra).
+  4. Dirección: en la captura, ¿los enlaces van en fila o en columna, y a qué caja se le pone esa flecha?
+- **Siguiente:** que responda esas preguntas en su dibujo; si se atasca en una, subir un escalón solo en esa.
+  Después, el resto del header (logo, acciones de la derecha y la caja del header entero con su dirección).
+  Cuando lo exporte a `docs/bocetos/home-header.png` y diga «revisa», revisar el boceto (pasos 2–4) antes de código.
 - El HTML y el CSS ya escritos no se pierden: se reorganizan según las cajas.
 
 Actualiza este bloque al cerrar cada sección.
