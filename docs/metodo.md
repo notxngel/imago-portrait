@@ -34,9 +34,10 @@ Cuando surja la duda «¿dónde pongo esto?», la respuesta casi siempre sale de
 - [ ] Commit con Conventional Commits y una línea en `docs/diario-tecnico.md`.
 
 ## Herramientas para los pasos 1 a 4
-- **Obsidian Canvas** (ya instalado): pegar la captura, dibujar las cajas encima y escribir etiquetas y flechas.
-- Alternativa: **Excalidraw** (gratis, en el navegador).
-- Guardar la captura con las cajas en `docs/bocetos/` (por ejemplo, `home-header.png`) para que cualquier IA pueda verla.
+- **Excalidraw** (excalidraw.com, gratis, en el navegador): pegar la captura y dibujar encima rectángulos, flechas y
+  texto. Elegido el 2026-11-29 porque Obsidian Canvas no permite dibujar sobre la imagen con comodidad.
+- Exportar el boceto como PNG a `docs/bocetos/` (por ejemplo, `home-header.png`) para que cualquier IA pueda verlo.
+  Si se quiere editar más tarde, guardar también el `.excalidraw` junto a él.
 
 ## Papel de la IA tutora en cada paso
 Sigue las reglas de `AGENTS.md` (Ángel escribe el código; escalera de pistas). Además:
