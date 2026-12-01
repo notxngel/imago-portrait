@@ -24,20 +24,20 @@
 
   <body>
     <header>
-      <nav class="nav-container">
+      <nav>
         <!-- navigation links  -->
-        <ul class="nav-links">
+        <ul class="nav__links">
           <li><a href="./index.html" aria-current="page">Home</a></li>
           <li><a href="./services.html">Services</a></li>
           <li><a href="./portfolio.html">Portfolio</a></li>
         </ul>
         <!-- logo  -->
         <div class="logo">
-          <a href="./index.html">Imago Portrait</a>
-          <p>Studio Photography</p>
+          <a class="logo__name" href="./index.html">Imago Portrait</a>
+          <p class="logo__tagline">Studio Photography</p>
         </div>
         <!-- navigation actions  -->
-        <ul class="nav-actions">
+        <ul class="nav__actions">
           <li>
             <a
               href="https://imagostudio9.pixieset.com/"
@@ -62,15 +62,15 @@
 
     <main>
       <section class="hero">
-        <img
+        <img class="hero__image"
           src="./public/images/mujer-embarazada-sonriendo.jpg"
           alt="Pregnant woman smiling"
           width="1200"
           height="800"
         />
-        <div class="hero-content">
-          <h1 class="hero-title">Every Form Of Beauty</h1>
-          <p class="hero-description">
+        <div class="hero__content">
+          <h1 class="hero__title">Every Form Of Beauty</h1>
+          <p class="hero__description">
             Intimate portraits & enduring elegance.
           </p>
         </div>
@@ -94,19 +94,20 @@
         </div>
       </section>
 
-      <section id="about-me">
-        <div class="about-me-img">
+      <section class="about">
+        <div class="about__photo">
           <img
             src="./public/images/mujer-sonriendo-a-la-camara.jpg"
             alt="Woman smiling at the camera"
             width="400"
             height="500"
           />
-          <p>Christian Photographer in New Jersey</p>
-          <h2>Hi, I'm Clara Lus</h2>
-          <p>
-            I am the heart behind Imago Portraits. My work is rooted in the
-            belief that every individual reflects the beauty, likeness, and
+          <div class="about__text">
+            <p>Christian Photographer in New Jersey</p>
+            <h2>Hi, I'm Clara Lus</h2>
+            <p>
+              I am the heart behind Imago Portraits. My work is rooted in the
+              belief that every individual reflects the beauty, likeness, and
             image of God—the Imago Dei. Through an artful, editorial lens, my
             goal is to create a warm, peaceful space where you can feel entirely
             yourself in front of the camera. Whether documenting intimate
@@ -114,7 +115,9 @@
             filled with grace and light—heirlooms you’ll cherish for decades to
             come.
           </p>
-          <a href="./about.html" class="btn-secondary">Learn More</a>
+          <a href="./about.html" class="btn--secondary">Learn More</a>
+          </div>
+
         </div>
       </section>
 
@@ -192,8 +195,8 @@
       <div class="footer-container">
         <div class="footer-links">
           <div class="logo">
-            <a href="./index.html">Imago Portrait</a>
-            <p>Studio Photography</p>
+            <a class="logo__name" href="./index.html">Imago Portrait</a>
+            <p class="logo__tagline">Studio Photography</p>
           </div>
           <ul class="nav-links">
             <li><a href="./index.html" aria-current="page">Home</a></li>

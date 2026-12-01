@@ -1,4 +1,4 @@
-a.btn {
+.btn {
     background-color: var(--primary);
     color: var(--on-primary);
     border-radius: var(--radius-subtle);
