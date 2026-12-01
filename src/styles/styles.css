@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+}
 :root {
   /* Surfaces & Backgrounds */
   --surface: #fff8f2;
@@ -39,6 +43,7 @@ body {
   font-family: var(--font-sans);
   background-color: var(--surface);
   color: var(--on-surface);
+  margin: 0;
 }
 
 h1,
@@ -78,4 +83,68 @@ p {
   color: var(--on-surface-variant);
   font-size: 0.75rem;
   margin: 0;
+}
+
+.logo {
+  text-align: center;
+}
+
+.logo a {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+}
+
+a.btn {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  border-radius: var(--radius-subtle);
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  display: inline-block;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Hero Section Styles */
+.hero {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero img {
+  filter: brightness(0.75);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+
+.hero-content {
+  color: var(--on-primary);
+  padding: 0 1.5rem;
+  position: relative;
+  text-align: center;
+  z-index: 1;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.hero-description {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
 }
