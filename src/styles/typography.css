@@ -1,0 +1,16 @@
+body {
+    font-family: var(--font-sans);
+    background-color: var(--surface);
+    color: var(--on-surface);
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-serif);
+}
+
+p {
+    line-height: 1.6;
+}

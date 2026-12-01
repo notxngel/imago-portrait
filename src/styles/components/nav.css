@@ -1,0 +1,37 @@
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--surface-container);
+}
+
+.nav-links,
+.nav-actions {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-container a {
+    text-decoration: none;
+    color: var(--on-surface);
+    font-weight: bold;
+}
+
+.logo p {
+    color: var(--on-surface-variant);
+    font-size: 0.75rem;
+    margin: 0;
+}
+
+.logo {
+    text-align: center;
+}
+
+.logo a {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+}
