@@ -36,5 +36,5 @@ Sitio web de fotografía editorial para **Imago Portraits** (Clara), construido 
 
 ---
 
-## Siguiente micro-tarea (Lunes · 60 min)
-- Rematar 2 detalles del `header` (`margin: 0` y `var(--surface)` en `body`, más estilo del enlace *Book a Session*) y empezar a maquetar la sección `.hero` con las 4 capas.
+## Siguiente micro-tarea (próxima sesión · 60 min)
+- Maquetar la sección siguiente al Hero en `index.html` y `src/styles/styles.css` (la barra de valores *Timeless / Personal & Intimate / Editorial / Authentic Connection* + la cita *«Photographs you'll love for decades»*) siguiendo las 4 capas.
