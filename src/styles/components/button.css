@@ -1,0 +1,8 @@
+a.btn {
+    background-color: var(--primary);
+    color: var(--on-primary);
+    border-radius: var(--radius-subtle);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    display: inline-block;
+}
