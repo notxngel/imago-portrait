@@ -7,7 +7,7 @@
     justify-content: center;
 }
 
-.hero img {
+.hero__image {
     filter: brightness(0.75);
     width: 100%;
     height: 100%;
@@ -16,7 +16,7 @@
     inset: 0;
 }
 
-.hero-content {
+.hero__content {
     color: var(--on-primary);
     padding: 0 1.5rem;
     position: relative;
@@ -24,14 +24,14 @@
     z-index: 1;
 }
 
-.hero-title {
+.hero__title {
     font-size: 3.5rem;
     text-transform: uppercase;
     font-weight: 400;
     margin-bottom: 1rem;
 }
 
-.hero-description {
+.hero__description {
     font-family: var(--font-serif);
     font-style: italic;
     font-size: 1.25rem;

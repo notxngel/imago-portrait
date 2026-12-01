@@ -1,0 +1,36 @@
+:root {
+  /* Surfaces & Backgrounds */
+  --surface: #fff8f2;
+  --surface-dim: #e1d9d0;
+  --surface-bright: #fff8f2;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #fbf2e9;
+  --surface-container: #f5ece3;
+  --surface-container-high: #efe7dd;
+  --surface-container-highest: #e9e1d8;
+
+  /* Typography & Text */
+  --on-surface: #2d241e;
+  --on-surface-variant: #5c5148;
+
+  /* Borders & Dividers */
+  --outline: #8c8077;
+  --outline-variant: #ded5cb;
+
+  /* Primary Brand (Espresso) */
+  --primary: #2d241e;
+  --on-primary: #fff8f2;
+  --primary-container: #473a32;
+  --on-primary-container: #fff8f2;
+
+  /* Secondary Accents */
+  --secondary: #745b4c;
+  --on-secondary: #ffffff;
+  --secondary-container: #f0e3d9;
+  --on-secondary-container: #2b170c;
+
+  /* Typography & Radius */
+  --font-serif: 'Playfair Display';
+  --font-sans: 'Plus Jakarta Sans';
+  --radius-subtle: 4px;
+}

@@ -1,4 +1,4 @@
-.nav-container {
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -6,8 +6,8 @@
     background-color: var(--surface-container);
 }
 
-.nav-links,
-.nav-actions {
+.nav__links,
+.nav__actions {
     list-style: none;
     display: flex;
     gap: 1rem;
@@ -15,23 +15,19 @@
     padding: 0;
 }
 
-.nav-container a {
+nav a {
     text-decoration: none;
     color: var(--on-surface);
-    font-weight: bold;
 }
 
-.logo p {
+.logo__tagline {
     color: var(--on-surface-variant);
     font-size: 0.75rem;
     margin: 0;
-}
-
-.logo {
     text-align: center;
 }
 
-.logo a {
+.logo__name {
     font-family: var(--font-serif);
     font-size: 1.5rem;
 }
