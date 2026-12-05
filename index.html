@@ -14,7 +14,9 @@
     <link rel="stylesheet" href="./src/styles/components/nav.css" />
     <link rel="stylesheet" href="./src/styles/components/hero.css" />
     <link rel="stylesheet" href="./src/styles/components/button.css" />
+    <link rel="stylesheet" href="./src/styles/components/philosophy.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="./src/styles/components/about.css" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
@@ -24,7 +26,7 @@
 
   <body>
     <header>
-      <nav>
+      <nav class="nav">
         <!-- navigation links  -->
         <ul class="nav__links">
           <li><a href="./index.html" aria-current="page">Home</a></li>
@@ -76,14 +78,14 @@
         </div>
       </section>
 
-      <section class="aditional-info">
-        <div>
+      <section class="philosophy">
+        <div class="philosophy__pillars">
           <p>Timeless</p>
           <p>Personal & Intimate</p>
           <p>Editorial</p>
           <p>Authentic Connection</p>
         </div>
-        <div>
+        <div class="philosophy__quote">
           <h2>Photographs you'll love for decades</h2>
           <p>
             "Crafted with quiet intention and natural light, every session is an
@@ -102,7 +104,8 @@
             width="400"
             height="500"
           />
-          <div class="about__text">
+        </div>
+        <div class="about__text">
             <p>Christian Photographer in New Jersey</p>
             <h2>Hi, I'm Clara Lus</h2>
             <p>
@@ -117,8 +120,6 @@
           </p>
           <a href="./about.html" class="btn--secondary">Learn More</a>
           </div>
-
-        </div>
       </section>
 
       <section id="contact-me">
@@ -192,13 +193,13 @@
     </main>
 
     <footer>
-      <div class="footer-container">
-        <div class="footer-links">
+      <div class="footer">
+        <div class="footer__links">
           <div class="logo">
             <a class="logo__name" href="./index.html">Imago Portrait</a>
             <p class="logo__tagline">Studio Photography</p>
           </div>
-          <ul class="nav-links">
+          <ul class="nav__links">
             <li><a href="./index.html" aria-current="page">Home</a></li>
             <li><a href="./services.html">Services</a></li>
             <li><a href="./portfolio.html">Portfolio</a></li>
