@@ -1,0 +1,126 @@
+.gallery {
+  background-color: var(--surface-container-low);
+  border-top: 1px solid var(--outline-variant);
+  border-bottom: 1px solid var(--outline-variant);
+  padding: 5.5rem 2rem;
+}
+
+.gallery__container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.gallery__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.gallery__eyebrow {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  margin: 0 0 0.5rem;
+}
+
+.gallery__header h2 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.gallery__all {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--on-surface);
+  white-space: nowrap;
+}
+
+.gallery__all:hover {
+  text-decoration: underline;
+}
+
+.gallery__photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.gallery__card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-subtle);
+  overflow: hidden;
+  transition: transform 0.25s ease;
+}
+
+.gallery__card:hover,
+.gallery__card:focus-visible {
+  transform: translateY(-4px);
+}
+
+.gallery__card img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.gallery__card-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--surface-container-lowest);
+}
+
+.gallery__card-label {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  margin-bottom: 0.25rem;
+}
+
+.gallery__card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: var(--on-surface);
+}
+
+.gallery__card-arrow {
+  font-size: 1.1rem;
+  color: var(--on-surface-variant);
+  transition: transform 0.2s ease;
+}
+
+.gallery__card:hover .gallery__card-arrow {
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .gallery {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .gallery__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gallery__photos {
+    grid-template-columns: 1fr;
+  }
+}

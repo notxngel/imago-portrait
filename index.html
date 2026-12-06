@@ -15,8 +15,11 @@
     <link rel="stylesheet" href="./src/styles/components/hero.css" />
     <link rel="stylesheet" href="./src/styles/components/button.css" />
     <link rel="stylesheet" href="./src/styles/components/philosophy.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="stylesheet" href="./src/styles/components/about.css" />
+    <link rel="stylesheet" href="./src/styles/components/gallery.css" />
+    <link rel="stylesheet" href="./src/styles/components/contact-me.css" />
+    <link rel="stylesheet" href="./src/styles/components/footer.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
@@ -38,6 +41,16 @@
           <a class="logo__name" href="./index.html">Imago Portrait</a>
           <p class="logo__tagline">Studio Photography</p>
         </div>
+        <button
+            class="nav__toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
         <!-- navigation actions  -->
         <ul class="nav__actions">
           <li>
@@ -64,7 +77,8 @@
 
     <main>
       <section class="hero">
-        <img class="hero__image"
+        <img
+          class="hero__image"
           src="./public/images/mujer-embarazada-sonriendo.jpg"
           alt="Pregnant woman smiling"
           width="1200"
@@ -106,11 +120,11 @@
           />
         </div>
         <div class="about__text">
-            <p>Christian Photographer in New Jersey</p>
-            <h2>Hi, I'm Clara Lus</h2>
-            <p>
-              I am the heart behind Imago Portraits. My work is rooted in the
-              belief that every individual reflects the beauty, likeness, and
+          <p>Christian Photographer in New Jersey</p>
+          <h2>Hi, I'm Clara Lus</h2>
+          <p>
+            I am the heart behind Imago Portraits. My work is rooted in the
+            belief that every individual reflects the beauty, likeness, and
             image of God—the Imago Dei. Through an artful, editorial lens, my
             goal is to create a warm, peaceful space where you can feel entirely
             yourself in front of the camera. Whether documenting intimate
@@ -118,13 +132,85 @@
             filled with grace and light—heirlooms you’ll cherish for decades to
             come.
           </p>
-          <a href="./about.html" class="btn--secondary">Learn More</a>
+          <a href="./about.html" class="btn btn--secondary">Learn More</a>
+        </div>
+      </section>
+      <section class="gallery">
+        <div class="gallery__container">
+          <div class="gallery__header">
+            <div>
+              <p class="gallery__eyebrow">Portfolio</p>
+              <h2>Browse my work</h2>
+            </div>
+            <a href="./portfolio.html" class="gallery__all"
+              >All Collections &nearr;</a
+            >
           </div>
+
+          <div class="gallery__photos">
+            <a href="./portfolio.html" class="gallery__card">
+              <img
+                src="./public/images/chica-tomando-el-sol-rodeada-de-arboles.jpg"
+                alt="Young woman enjoying the sun surrounded by trees"
+                loading="lazy"
+                width="350"
+                height="500"
+              />
+              <div class="gallery__card-info">
+                <div>
+                  <span class="gallery__card-label">Archive 01</span>
+                  <h3>Portraits</h3>
+                </div>
+                <span class="gallery__card-arrow" aria-hidden="true"
+                  >&rarr;</span
+                >
+              </div>
+            </a>
+
+            <a href="./portfolio.html" class="gallery__card">
+              <img
+                src="./public/images/esposo-y-esposa-celebrando-su-embarazo.jpg"
+                alt="Couple celebrating their pregnancy"
+                loading="lazy"
+                width="600"
+                height="450"
+              />
+              <div class="gallery__card-info">
+                <div>
+                  <span class="gallery__card-label">Archive 02</span>
+                  <h3>Maternity</h3>
+                </div>
+                <span class="gallery__card-arrow" aria-hidden="true"
+                  >&rarr;</span
+                >
+              </div>
+            </a>
+
+            <a href="./portfolio.html" class="gallery__card">
+              <img
+                src="./public/images/personas-caminando-por-la-calle-sonriendo.jpeg"
+                alt="People walking down the street smiling"
+                loading="lazy"
+                width="350"
+                height="500"
+              />
+              <div class="gallery__card-info">
+                <div>
+                  <span class="gallery__card-label">Archive 03</span>
+                  <h3>Couple</h3>
+                </div>
+                <span class="gallery__card-arrow" aria-hidden="true"
+                  >&rarr;</span
+                >
+              </div>
+            </a>
+          </div>
+        </div>
       </section>
 
-      <section id="contact-me">
-        <div>
-          <p>Inquire & Book</p>
+      <section class="contact-me">
+        <div class="contact-me__content">
+          <p class="contact-me__eyebrow">Inquire &amp; Book</p>
           <h2>Let's connect</h2>
           <p>
             Your story is one-of-a-kind, and it deserves to be documented with
@@ -132,68 +218,15 @@
             you’re walking through, check availability, or simply say hello. I
             can’t wait to create something enduring together.
           </p>
-        </div>
-      </section>
-
-      <section id="gallery">
-        <form action="">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-            width="24"
-            height="24"
-            fill="none"
-            aria-hidden="true"
-            stroke="currentColor"
-            stroke-width="1.75"
-            stroke-linecap="round"
-            stroke-linejoin="round"
+          <a href="./contact.html" class="btn btn--secondary btn--light"
+            >Contact Me <span aria-hidden="true">&rarr;</span></a
           >
-            <rect
-              x="3"
-              y="11"
-              width="18"
-              height="11"
-              rx="2"
-              ry="2"
-              stroke="currentColor"
-            />
-            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-            <circle cx="12" cy="16" r="1.5" fill="currentColor" stroke="none" />
-            <path d="M12 17.5v2" />
-          </svg>
-          <label for="gallery-form">Do you have your gallery code </label>
-          <input type="text" id="gallery-form" placeholder="093J-B5G6" />
-          <button type="submit" class="btn">Login</button>
-        </form>
-        <div class="gallery-photos">
-          <img
-            src="./public/images/chica-tomando-el-sol-rodeada-de-arboles.jpg"
-            alt="Young woman enjoying the sun surrounded by trees"
-            loading="lazy"
-            width="350"
-            height="500"
-          />
-          <img
-            src="./public/images/esposo-y-esposa-celebrando-su-embarazo.jpg"
-            alt="Couple celebrating their pregnancy"
-            loading="lazy"
-            width="600"
-            height="450"
-          />
-          <img
-            src="./public/images/personas-caminando-por-la-calle-sonriendo.jpeg"
-            alt="People walking down the street smiling"
-            loading="lazy"
-            width="350"
-            height="500"
-          />
         </div>
       </section>
     </main>
 
-    <footer>
-      <div class="footer">
+    <footer class="footer">
+      <div class="footer__container">
         <div class="footer__links">
           <div class="logo">
             <a class="logo__name" href="./index.html">Imago Portrait</a>
@@ -214,10 +247,12 @@
             <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
-      </div>
-      <div>
-        <p>&copy; 2026 Imago Portraits. All rights reserved.</p>
+
+        <div class="footer__bottom">
+          <p>&copy; 2026 Imago Portraits. All rights reserved.</p>
+        </div>
       </div>
     </footer>
+    <script src="./src/scripts/nav.js"></script>
   </body>
 </html>
