@@ -66,22 +66,119 @@
   margin: 0.2rem 0 0;
 }
 
+.nav__toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.nav__toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: var(--on-surface);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
 @media (max-width: 900px) {
   .nav {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: 1rem;
+    grid-template-columns: 1fr auto;
+    justify-items: start;
+    gap: 0;
     padding: 1rem 1.5rem;
   }
 
   .logo {
-    order: -1;
+    order: 1;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .nav__toggle {
+    order: 2;
+    display: flex;
   }
 
   .nav__links,
   .nav__actions {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1.25rem;
+    display: none;
+    grid-column: 1 / -1;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  /* Estado abierto: pantalla completa oscura estilo ActNow */
+  .nav.nav--open {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    align-content: start;
+    background-color: var(--primary);
+    border-bottom: none;
+    padding: 1.25rem 1.75rem 2.5rem;
+    overflow-y: auto;
+  }
+
+  .nav.nav--open .logo__name {
+    color: var(--on-primary);
+  }
+
+  .nav.nav--open .logo__tagline {
+    color: var(--outline-variant);
+  }
+
+  /* Animación del botón hamburguesa a X */
+  .nav.nav--open .nav__toggle span {
+    background-color: var(--on-primary);
+  }
+
+  .nav.nav--open .nav__toggle span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nav.nav--open .nav__toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav.nav--open .nav__toggle span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .nav.nav--open .nav__links {
+    display: flex;
+    order: 3;
+    margin-top: 2.5rem;
+  }
+
+  .nav.nav--open .nav__actions {
+    display: flex;
+    order: 4;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  /* Tipografía grande y limpia alineada a la izquierda */
+  .nav.nav--open .nav__links a,
+  .nav.nav--open .nav__actions a:not(.btn) {
+    font-family: var(--font-serif);
+    font-size: 1.65rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    color: var(--on-primary);
+  }
+
+  /* Botón invertido para que contraste sobre el fondo oscuro */
+  .nav.nav--open a.btn {
+    margin-top: 0.5rem;
+    background-color: var(--on-primary);
+    color: var(--primary);
   }
 }
