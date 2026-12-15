@@ -11,6 +11,7 @@
 .about__photo {
   background-color: var(--surface-container-high);
   padding: 12px;
+  margin: 0;
 }
 
 .about__photo img {
@@ -22,8 +23,8 @@
   max-width: 520px;
 }
 
-/* Subtítulo superior ("Christian Photographer in New Jersey") */
-.about__text p:first-of-type {
+/* Subtítulo superior ("Christian Photographer in New Jersey" / "Founder & Artist") */
+.about__eyebrow {
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.14em;
@@ -32,6 +33,7 @@
   margin: 0 0 0.9rem;
 }
 
+.about__text h1,
 .about__text h2 {
   font-size: clamp(2.2rem, 4vw, 3.2rem);
   font-weight: 400;
@@ -39,14 +41,181 @@
   margin: 0 0 1.5rem;
 }
 
+/* Extensiones para about.html (sin afectar index.html) */
+.about--page {
+  align-items: start;
+}
+
+.about__plate {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 0.75rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+}
+
+.about__medium {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--surface-container-low);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-subtle);
+}
+
+.about__medium-label,
+.about__medium-badge {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+}
+
+.about__medium-value {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--on-surface);
+  margin: 0.25rem 0 0;
+}
+
+/* The Studio Tenets */
+.tenets {
+  background-color: var(--surface-container-low);
+  border-top: 1px solid var(--outline-variant);
+  border-bottom: 1px solid var(--outline-variant);
+  padding: 5rem 2rem;
+}
+
+.tenets__container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.tenets__header {
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.tenets__eyebrow {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  margin: 0 0 0.75rem;
+}
+
+.tenets__header h2 {
+  max-width: 24ch;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.tenets__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.tenets__card {
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem 2rem 1rem 0;
+  border-right: 1px solid var(--outline-variant);
+}
+
+.tenets__card:nth-child(2) {
+  padding-inline: 2rem;
+}
+
+.tenets__card:last-child {
+  padding: 2.5rem 0 1rem 2rem;
+  border-right: none;
+}
+
+.tenets__card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.tenets__number {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--secondary);
+}
+
+.tenets__tag,
+.tenets__footer {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.tenets__tag {
+  color: var(--on-surface-variant);
+}
+
+.tenets__card h3 {
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 0 0 0.85rem;
+}
+
+.tenets__card p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--on-surface-variant);
+  margin: 0 0 1.75rem;
+  flex-grow: 1;
+}
+
+.tenets__footer {
+  color: var(--on-surface);
+}
+
+@media (max-width: 768px) {
+  .tenets {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .tenets__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tenets__card,
+  .tenets__card:nth-child(2),
+  .tenets__card:last-child {
+    padding: 2rem 0;
+    border-right: none;
+    border-bottom: 1px solid var(--outline-variant);
+  }
+
+  .tenets__card:last-child {
+    border-bottom: none;
+  }
+}
+
 /* Párrafo descriptivo */
-.about__text p:not(:first-of-type) {
+.about__body {
   font-size: 0.98rem;
   line-height: 1.7;
   color: var(--on-surface-variant);
   margin: 0 0 1.5rem;
 }
-
 
 .about__text .btn--secondary:hover {
   background-color: var(--primary-container);

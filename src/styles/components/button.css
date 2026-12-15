@@ -8,7 +8,9 @@ button.btn {
   padding: 0.5rem 1rem;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 .btn:hover {
   background-color: var(--primary-container);
@@ -29,4 +31,30 @@ button.btn--light {
 a.btn--light:hover,
 button.btn--light:hover {
   background-color: var(--surface-dim);
+}
+
+a.btn--outline-light,
+button.btn--outline-light {
+  background-color: transparent;
+  color: var(--on-primary);
+  border: 1px solid var(--outline-variant);
+}
+
+a.btn--outline-light:hover,
+button.btn--outline-light:hover {
+  background-color: var(--primary-container);
+  border-color: var(--on-primary);
+}
+
+a.btn--outline-light,
+button.btn--outline-light {
+  background-color: transparent;
+  border: 1px solid var(--outline);
+  transition: border-color 0.2s ease;
+}
+
+a.btn--outline-light:hover,
+button.btn--outline-light:hover {
+  border-color: var(--on-primary);
+  background-color: transparent;
 }

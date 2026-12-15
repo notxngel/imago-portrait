@@ -1,29 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About-Imago Portrait</title>
+    <meta
+      name="description"
+      content="Imago Portrait, a portrait studio based in NJ"
+    />
+    <title>About - Imago Portraits</title>
     <link rel="stylesheet" href="./src/styles/reset.css" />
     <link rel="stylesheet" href="./src/styles/variables.css" />
     <link rel="stylesheet" href="./src/styles/typography.css" />
     <link rel="stylesheet" href="./src/styles/components/nav.css" />
-    <link rel="stylesheet" href="./src/styles/components/hero.css" />
     <link rel="stylesheet" href="./src/styles/components/button.css" />
-    <link rel="stylesheet" href="./src/styles/components/philosophy.css" />
     <link rel="stylesheet" href="./src/styles/components/about.css" />
-    <link rel="stylesheet" href="./src/styles/components/gallery.css" />
     <link rel="stylesheet" href="./src/styles/components/contact-me.css" />
     <link rel="stylesheet" href="./src/styles/components/footer.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link 
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
-    rel="stylesheet"
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
     />
-    </head>
-<body>
+  </head>
+  <body>
     <header>
       <nav class="nav">
         <!-- navigation links  -->
@@ -39,11 +39,11 @@
           <p class="logo__tagline">Studio Photography</p>
         </div>
         <button
-            class="nav__toggle"
-            type="button"
-            aria-label="Toggle navigation"
-            aria-expanded="false"
-            >
+          class="nav__toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
           <span></span>
           <span></span>
           <span></span>
@@ -72,7 +72,138 @@
       </nav>
     </header>
     <main>
+      <!-- 1. INTRO & BIO (Reutiliza .about de index.html) -->
+      <section class="about about--page" aria-labelledby="about-heading">
+        <figure class="about__photo">
+          <img
+            src="./public/images/mujer-sonriendo-a-la-camara.jpg"
+            alt="Clara Lus smiling at the camera"
+            width="400"
+            height="500"
+          />
+          <figcaption class="about__plate">
+            <span>Plate No. 01 — Archive 2026</span>
+            <span>Clara Lus</span>
+          </figcaption>
+        </figure>
 
+        <div class="about__text">
+          <p class="about__eyebrow">Founder &amp; Artist</p>
+          <h1 id="about-heading">Hi, I am Clara Lus</h1>
+          <p class="about__body">
+            My photography journey is deeply rooted in the Latin concept of
+            <em>Imago Dei</em> —the image of God. I believe every human being
+            carries an inherent sacred beauty, dignity, and light that deserves
+            to be seen, honored, and preserved with gentle reverence.
+          </p>
+          <p class="about__body">
+            My approach behind the lens is intentionally unhurried and peaceful.
+            No rigid poses or artificial pressure—just a natural space where you
+            can breathe, connect, and be fully yourself amidst soft, golden
+            light.
+          </p>
+          <p class="about__body">
+            Whether we are walking through an apple orchard at sunset or
+            documenting the quiet arrival of a new chapter, these photographs
+            are crafted to become heirlooms you will cherish for decades to
+            come.
+          </p>
+
+          <aside class="about__medium" aria-label="Studio medium and history">
+            <div>
+              <span class="about__medium-label">Medium of Choice</span>
+              <p class="about__medium-value">
+                Natural Ambient Light &amp; Archival Film
+              </p>
+            </div>
+            <span class="about__medium-badge">Est. 2018</span>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2. THE STUDIO TENETS -->
+      <section class="tenets" aria-labelledby="tenets-heading">
+        <div class="tenets__container">
+          <header class="tenets__header">
+            <p class="tenets__eyebrow">The Studio Tenets</p>
+            <h2 id="tenets-heading">
+              Preserving presence, stillness, and timeless reverence.
+            </h2>
+          </header>
+
+          <div class="tenets__grid">
+            <article class="tenets__card">
+              <div class="tenets__card-top">
+                <span class="tenets__number">01</span>
+                <span class="tenets__tag">Doctrine</span>
+              </div>
+              <h3>Rooted in Faith &amp; Imago Dei</h3>
+              <p>
+                Every session begins with the understanding that human life is
+                inherently sacred. Our portraiture captures honest reflection,
+                seeking grace in vulnerability and truth.
+              </p>
+              <span class="tenets__footer">Sacred Dignity</span>
+            </article>
+
+            <article class="tenets__card">
+              <div class="tenets__card-top">
+                <span class="tenets__number">02</span>
+                <span class="tenets__tag">Philosophy</span>
+              </div>
+              <h3>Natural Light &amp; Quiet Aesthetics</h3>
+              <p>
+                Rejecting flash saturation and stiff studio artificiality. We
+                work in cadence with early dawn or golden dusk, yielding
+                photographs with organic film grain and velvet shadows.
+              </p>
+              <span class="tenets__footer">Golden Hour Focus</span>
+            </article>
+
+            <article class="tenets__card">
+              <div class="tenets__card-top">
+                <span class="tenets__number">03</span>
+                <span class="tenets__tag">Territory</span>
+              </div>
+              <h3>Based in NJ &amp; Traveling Worldwide</h3>
+              <p>
+                Conveniently anchored amidst the rustic coasts and orchards of
+                New Jersey, while regularly packing flight cases for destination
+                portraiture and private commissions abroad.
+              </p>
+              <span class="tenets__footer">Available for Travel</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CIERRE (Reutiliza .contact-me de index.html) -->
+      <section class="contact-me" aria-labelledby="about-cta-heading">
+        <div class="contact-me__content">
+          <p class="contact-me__eyebrow">Let Us Begin</p>
+          <h2 id="about-cta-heading">
+            Ready to preserve your heirloom chapter?
+          </h2>
+          <p class="contact-me__body">
+            Every portrait experience is tailored with patient intention. Let us
+            converse about your vision, location, or upcoming milestone.
+          </p>
+          <div class="contact-me__actions">
+            <a href="./portfolio.html" class="btn btn--secondary btn--light">
+              View Portfolio <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a
+              href="./contact.html"
+              class="btn btn--secondary btn--outline-light"
+            >
+              Contact Me
+            </a>
+          </div>
+          <p class="contact-me__note">
+            Typical reply within 24 hours &bull; Limited seasonal bookings
+          </p>
+        </div>
+      </section>
     </main>
     <footer class="footer">
       <div class="footer__container">
@@ -82,7 +213,7 @@
             <p class="logo__tagline">Studio Photography</p>
           </div>
           <ul class="nav__links">
-            <li><a href="./index.html" aria-current="page">Home</a></li>
+            <li><a href="./index.html">Home</a></li>
             <li><a href="./services.html">Services</a></li>
             <li><a href="./portfolio.html">Portfolio</a></li>
             <li><a href="./about.html" aria-current="page">About</a></li>
@@ -97,7 +228,11 @@
             <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
+        <div class="footer__bottom">
+          <p>&copy; 2026 Imago Portraits. All rights reserved.</p>
+        </div>
+      </div>
     </footer>
-        <script src="./src/scripts/nav.js"></script>
-</body>
+    <script src="./src/scripts/nav.js"></script>
+  </body>
 </html>

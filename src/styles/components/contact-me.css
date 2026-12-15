@@ -26,11 +26,27 @@
   margin: 0 0 1.5rem;
 }
 
-.contact-me__content p:not(.contact-me__eyebrow) {
+.contact-me__body {
   font-size: 0.98rem;
   line-height: 1.7;
   color: var(--outline-variant);
   margin: 0 0 2.25rem;
+}
+
+.contact-me__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.contact-me__note {
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--outline-variant);
+  margin: 0;
 }
 
 @media (max-width: 768px) {
